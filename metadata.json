@@ -1,0 +1,6 @@
+{
+    "name": "DrawDar",
+    "description": "A fast, expressive infinite whiteboard and diagramming studio with smart connectors, sticky notes, frames, presentation mode, and crisp or hand-drawn vector styles.",
+    "requestFramePermissions": [],
+    "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
