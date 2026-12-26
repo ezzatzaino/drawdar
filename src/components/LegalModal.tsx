@@ -22,7 +22,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ open, onClose }) => {
                 <div className="flex items-start justify-between border-b border-zinc-200/80 px-5 py-4 dark:border-zinc-700/60">
                     <div>
                         <h2 className="font-display text-lg font-semibold text-zinc-900 dark:text-zinc-100">Privacy & Terms</h2>
-                        <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">How Sketchora handles your data</p>
+                        <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">How DrawDar handles your data</p>
                     </div>
                     <button
                         onClick={onClose}
@@ -60,8 +60,8 @@ export const LegalModal: React.FC<LegalModalProps> = ({ open, onClose }) => {
                             <section>
                                 <h3 className="mb-1 font-semibold text-zinc-900 dark:text-zinc-100">Your board stays in your browser</h3>
                                 <p>
-                                    Sketchora currently runs in your browser. Boards, workspaces, projects, preferences, and active selections are stored locally using browser
-                                    storage. This app does not upload board content to a Sketchora server.
+                                    DrawDar currently runs in your browser. Boards, workspaces, projects, preferences, and active selections are stored locally using browser
+                                    storage. This app does not upload board content to a DrawDar server.
                                 </p>
                             </section>
 
@@ -96,7 +96,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ open, onClose }) => {
                             <section>
                                 <h3 className="mb-1 font-semibold text-zinc-900 dark:text-zinc-100">Use at your own discretion</h3>
                                 <p>
-                                    Sketchora is provided as-is for creating and editing visual boards. You are responsible for the content you create, import, export, or share
+                                    DrawDar is provided as-is for creating and editing visual boards. You are responsible for the content you create, import, export, or share
                                     outside the app.
                                 </p>
                             </section>

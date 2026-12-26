@@ -1,8 +1,8 @@
-# Sketchora
+# DrawDar
 
-Sketchora is a fast, expressive infinite-canvas studio for diagrams, wireframes, brainstorming, planning, and visual notes. It combines a polished whiteboard interface with vector drawing tools, smart connectors, presentation mode, workspaces, and local-first board storage.
+DrawDar is a fast, expressive infinite-canvas studio for diagrams, wireframes, brainstorming, planning, and visual notes. It combines a polished whiteboard interface with vector drawing tools, smart connectors, presentation mode, workspaces, and local-first board storage.
 
-The app is branded **Sketchera** in the interface and project metadata.
+The app is branded **DrawDar** in the interface and project metadata.
 
 ## Highlights
 
@@ -89,7 +89,7 @@ src/
 
 ## Data and Privacy
 
-Sketchora stores workspaces, projects, boards, preferences, and active selections in browser `localStorage`. Data remains in the current browser and is not automatically sent to or synchronized with a backend.
+DrawDar stores workspaces, projects, boards, preferences, and active selections in browser `localStorage`. Data remains in the current browser and is not automatically sent to or synchronized with a backend.
 
 Use the export menu to download:
 
